@@ -55,7 +55,7 @@ query ($start: date!, $end: date!, $last_id: Int!, $page_size: Int!) {
 """
 
 
-def fetch_pages(token, start, end):
+def fetch_pages(token, start, end, query=QUERY):
     """Return every page of books as the exact text Hardcover sent."""
     headers = {"Authorization": f"Bearer {token}", "User-Agent": "BookRecommender"}
     pages = []
@@ -72,7 +72,7 @@ def fetch_pages(token, start, end):
         response = send_request(
             "POST",
             API_URL,
-            json={"query": QUERY, "variables": variables},
+            json={"query": query, "variables": variables},
             headers=headers,
         )
         body = response.json()
