@@ -1,0 +1,82 @@
+{
+  "kind": "books#volume",
+  "id": "63v60QEACAAJ",
+  "etag": "+FHYuftzu+g",
+  "selfLink": "https://www.googleapis.com/books/v1/volumes/63v60QEACAAJ",
+  "volumeInfo": {
+    "title": "Miss Archer",
+    "subtitle": "A Novel",
+    "authors": [
+      "Jordan Harrison"
+    ],
+    "publisher": "HarperCollins Publishers",
+    "publishedDate": "2027-01-05",
+    "description": "\u003cp\u003e\u003cb\u003eA sharp, tender, and genre-bending debut novel from the mind of celebrated playwright and Pulitzer Prize finalist, Jordan Harrison, about a young woman and the strange, brilliant boy she's entrusted to raise.\u003c/b\u003e\u003c/p\u003e \u003cp\u003eGrowing up in the Squares, Dre Archer was always told human history was over. Until the day a mysterious woman arrives, plucks her from all she knows, and recruits her as governess to an enigmatic five-year-old boy. Albie is rash, emotionally obtuse, and possibly a genius. He also believes the year is 1884--two centuries before Dre was born. Everyone working at his family's grand Victorian manor strives to maintain the illusion, keeping the modern world safely outside their doors. Dre is expected to follow along and \u003ci\u003enot ask questions\u003c/i\u003e.\u003c/p\u003e \u003cp\u003eAt first, Dre works hard to embody her role as \"Miss Archer,\" with comportment lessons and corsets, like an actor in one of her favorite period dramas. But somewhere along the way, the performance begins to feel real--as does her bond with this singular boy. Slowly she is overwhelmed by questions: Why the weird adherence to the 19thcentury, when it's the dawn of the 22nd? Why has she never met\u003cbr\u003e Albie's elusive parents? Who are her shadowy employers? And what is her job, really?\u003c/p\u003e \u003cp\u003eIn her mounting determination to unlock these mysteries, Dre finds herself flouting the draconian rules of the house. As a series of Russian doll-like revelations brings her closer to the truth, Dre must go to dangerous lengths to protect her young charge, who she has, without quite meaning to, come to love as her own.\u003c/p\u003e \u003cp\u003e\u003ci\u003eNever Let Me Go\u003c/i\u003e meets \u003ci\u003eRebecca\u003c/i\u003e in this audaciously original, precisely rendered, and propulsive literary debut. Blending speculative fiction with the Gothic tradition, \u003ci\u003eMiss Archer\u003c/i\u003e deftly explores our yearning for the analog world as we tumble into the future, investigating the nature of individual genius--and what it truly means to be human.\u003c/p\u003e",
+    "industryIdentifiers": [
+      {
+        "type": "ISBN_10",
+        "identifier": "006346862X"
+      },
+      {
+        "type": "ISBN_13",
+        "identifier": "9780063468627"
+      }
+    ],
+    "readingModes": {
+      "text": false,
+      "image": false
+    },
+    "pageCount": 272,
+    "printedPageCount": 272,
+    "dimensions": {
+      "height": "21.00 cm",
+      "width": "14.00 cm",
+      "thickness": "2.40 cm"
+    },
+    "printType": "BOOK",
+    "categories": [
+      "Fiction / Literary",
+      "Fiction / Gothic",
+      "Fiction / Science Fiction / Androids, Robots & Artificial Intelligences",
+      "Fiction / Coming of Age",
+      "Fiction / Family Life / General",
+      "Fiction / Dystopian"
+    ],
+    "maturityRating": "NOT_MATURE",
+    "allowAnonLogging": false,
+    "contentVersion": "preview-1.0.0",
+    "panelizationSummary": {
+      "containsEpubBubbles": false,
+      "containsImageBubbles": false
+    },
+    "imageLinks": {
+      "smallThumbnail": "http://books.google.com/books/content?id=63v60QEACAAJ&printsec=frontcover&img=1&zoom=5&imgtk=AFLRE70-a73csd3dyGCU1qyefRhuc_26qgvYHCZ9GgMhknGil6-Mi2Xby5F1fzGoNXgq1p7Edv1ZlOlEcEvsBGFUJ5YsfIhHH5lfRsx6Qf4-IKe3H8piaEPGki0TdXYsCJaEoe2EHB-X&source=gbs_api",
+      "thumbnail": "http://books.google.com/books/content?id=63v60QEACAAJ&printsec=frontcover&img=1&zoom=1&imgtk=AFLRE72wdM-D_v7SrerKw0TnfY682HbKcEKMWfO4I7cxh9s17I3K1MqaM9TrpjVTO19he8cI6fQRyw-jQ4kSL5xsDXznwUOvrrDEqq4TPVIAQsY-z4DNWbXWq6tXi8Xo-JrV8u7Qgm2s&source=gbs_api"
+    },
+    "language": "en",
+    "previewLink": "http://books.google.com/books?id=63v60QEACAAJ&hl=&source=gbs_api",
+    "infoLink": "https://play.google.com/store/books/details?id=63v60QEACAAJ&source=gbs_api",
+    "canonicalVolumeLink": "https://play.google.com/store/books/details?id=63v60QEACAAJ"
+  },
+  "saleInfo": {
+    "country": "US",
+    "saleability": "NOT_FOR_SALE",
+    "isEbook": false
+  },
+  "accessInfo": {
+    "country": "US",
+    "viewability": "NO_PAGES",
+    "embeddable": false,
+    "publicDomain": false,
+    "textToSpeechPermission": "ALLOWED",
+    "epub": {
+      "isAvailable": false
+    },
+    "pdf": {
+      "isAvailable": false
+    },
+    "webReaderLink": "http://play.google.com/books/reader?id=63v60QEACAAJ&hl=&source=gbs_api",
+    "accessViewStatus": "NONE",
+    "quoteSharingAllowed": false
+  }
+}

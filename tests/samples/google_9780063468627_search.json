@@ -1,0 +1,80 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "63v60QEACAAJ",
+      "etag": "CZuYM7Yz8P4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/63v60QEACAAJ",
+      "volumeInfo": {
+        "title": "Miss Archer",
+        "subtitle": "A Novel",
+        "authors": [
+          "Jordan Harrison"
+        ],
+        "publisher": "William Morrow",
+        "publishedDate": "2027-01-05",
+        "description": "A sharp, tender, and genre-bending debut novel from the mind of celebrated playwright and Pulitzer Prize finalist, Jordan Harrison, about a young woman and the strange, brilliant boy she's entrusted to raise. Growing up in the Squares, Dre Archer was always told human history was over. Until the day a mysterious woman arrives, plucks her from all she knows, and recruits her as governess to an enigmatic five-year-old boy. Albie is rash, emotionally obtuse, and possibly a genius. He also believes the year is 1884--two centuries before Dre was born. Everyone working at his family's grand Victorian manor strives to maintain the illusion, keeping the modern world safely outside their doors. Dre is expected to follow along and not ask questions. At first, Dre works hard to embody her role as \"Miss Archer,\" with comportment lessons and corsets, like an actor in one of her favorite period dramas. But somewhere along the way, the performance begins to feel real--as does her bond with this singular boy. Slowly she is overwhelmed by questions: Why the weird adherence to the 19thcentury, when it's the dawn of the 22nd? Why has she never met Albie's elusive parents? Who are her shadowy employers? And what is her job, really? In her mounting determination to unlock these mysteries, Dre finds herself flouting the draconian rules of the house. As a series of Russian doll-like revelations brings her closer to the truth, Dre must go to dangerous lengths to protect her young charge, who she has, without quite meaning to, come to love as her own. Never Let Me Go meets Rebecca in this audaciously original, precisely rendered, and propulsive literary debut. Blending speculative fiction with the Gothic tradition, Miss Archer deftly explores our yearning for the analog world as we tumble into the future, investigating the nature of individual genius--and what it truly means to be human.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "006346862X"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9780063468627"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=63v60QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=63v60QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=63v60QEACAAJ&dq=isbn:9780063468627&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=63v60QEACAAJ&dq=isbn:9780063468627&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Miss_Archer.html?hl=&id=63v60QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=63v60QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Blending speculative fiction with the Gothic tradition, Miss Archer deftly explores our yearning for the analog world as we tumble into the future, investigating the nature of individual genius--and what it truly means to be human."
+      }
+    }
+  ]
+}

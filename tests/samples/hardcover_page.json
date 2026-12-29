@@ -1,0 +1,636 @@
+{
+  "data": {
+    "books": [
+      {
+        "id": 2477170,
+        "canonical_id": null,
+        "title": "Cygnus",
+        "subtitle": null,
+        "slug": "cygnus",
+        "description": null,
+        "release_date": "2026-12-08",
+        "release_year": 2026,
+        "pages": 297,
+        "rating": 4.25,
+        "ratings_count": 4,
+        "users_count": 19,
+        "compilation": false,
+        "cached_contributors": [
+          {
+            "author": {
+              "id": 237412,
+              "slug": "marko-kloos",
+              "name": "Marko Kloos",
+              "image": {
+                "id": 7019378,
+                "url": "https://assets.hardcover.app/author/237412/2c301108-1490-4002-b238-e5fd6f19b308.png",
+                "color": "#5e1f16",
+                "width": 1280,
+                "height": 961,
+                "color_name": "Brown"
+              }
+            },
+            "contribution": "Author",
+            "contributor_role_id": 1,
+            "contributor_specialization_id": null,
+            "contributor_role_name": "Author",
+            "contributor_specialization_name": null,
+            "contributor_role_blurb": "The author of a written work.",
+            "contributor_specialization_blurb": null,
+            "primary": true
+          }
+        ],
+        "cached_image": {
+          "id": 7102774,
+          "url": "https://assets.hardcover.app/edition/32766262/c8fe4e2f-4aca-43fd-aa1a-974909a95128.jpg",
+          "color": "#648061",
+          "width": 1650,
+          "height": 2513,
+          "color_name": "Gray",
+          "frame_count": 1
+        },
+        "cached_tags": {
+          "Tag": [],
+          "Mood": [],
+          "Genre": [
+            {
+              "tag": "Adventure",
+              "count": 1,
+              "tagSlug": "adventure",
+              "category": "Genre",
+              "categorySlug": "genre",
+              "spoilerRatio": 0.0
+            }
+          ],
+          "Group": [],
+          "Content Warning": []
+        },
+        "editions": [
+          {
+            "id": 32766262,
+            "title": "Cygnus",
+            "isbn_10": "1662535848",
+            "isbn_13": "9781662535840",
+            "pages": 297,
+            "release_date": "2026-12-08",
+            "edition_format": "Kindle",
+            "reading_format_id": 4,
+            "users_count": 7,
+            "language": {
+              "language": "English"
+            },
+            "publisher": {
+              "name": "47North"
+            }
+          },
+          {
+            "id": 32833758,
+            "title": "Cygnus",
+            "isbn_10": "166253583X",
+            "isbn_13": "9781662535833",
+            "pages": null,
+            "release_date": "2026-12-08",
+            "edition_format": "Paperback",
+            "reading_format_id": 1,
+            "users_count": 4,
+            "language": {
+              "language": "English"
+            },
+            "publisher": {
+              "name": "47North"
+            }
+          }
+        ]
+      },
+      {
+        "id": 2775473,
+        "canonical_id": null,
+        "title": "The Bloodfire Oath",
+        "subtitle": null,
+        "slug": "the-bloodfire-oath",
+        "description": null,
+        "release_date": "2026-12-01",
+        "release_year": 2026,
+        "pages": 384,
+        "rating": 5.0,
+        "ratings_count": 1,
+        "users_count": 26,
+        "compilation": false,
+        "cached_contributors": [
+          {
+            "author": {
+              "id": 415424,
+              "slug": "chloe-c-penaranda",
+              "name": "Chloe C. Peñaranda",
+              "image": {
+                "id": 4781508,
+                "url": "https://assets.hardcover.app/author/415424/23dab2b2-9a61-4814-97e6-bc08ae03ce05.jpeg",
+                "color": "#b5bdd8",
+                "width": 587,
+                "height": 768,
+                "color_name": "Pink"
+              }
+            },
+            "contribution": "Author",
+            "contributor_role_id": 1,
+            "contributor_specialization_id": null,
+            "contributor_role_name": "Author",
+            "contributor_specialization_name": null,
+            "contributor_role_blurb": "The author of a written work.",
+            "contributor_specialization_blurb": null,
+            "primary": true
+          }
+        ],
+        "cached_image": {
+          "id": 7573334,
+          "url": "https://assets.hardcover.app/external_data/3839447/d81e88a1dd47fd68b89d315417fcfc3160b5b87a.jpeg",
+          "color": "#c10001",
+          "width": 327,
+          "height": 500,
+          "color_name": "Purple"
+        },
+        "cached_tags": {
+          "Tag": [],
+          "Mood": [],
+          "Genre": [],
+          "Group": [],
+          "Content Warning": []
+        },
+        "editions": [
+          {
+            "id": 33096214,
+            "title": "The Bloodfire Oath",
+            "isbn_10": "103509584X",
+            "isbn_13": "9781035095841",
+            "pages": 384,
+            "release_date": "2026-01-01",
+            "edition_format": "Kindle Edition",
+            "reading_format_id": 4,
+            "users_count": 7,
+            "language": {
+              "language": "English"
+            },
+            "publisher": {
+              "name": "Tor Bramble"
+            }
+          }
+        ]
+      },
+      {
+        "id": 2902162,
+        "canonical_id": null,
+        "title": "Miss Archer",
+        "subtitle": null,
+        "slug": "miss-archer",
+        "description": "Growing up in the Squares, Dre Archer was always told human history was over. Until the day she is plucked from all she knows, and recruited as governess to an enigmatic five-year-old boy. Albie is rash, emotionally obtuse, and possibly a genius. He also believes the year is 1884―two centuries before Dre was born. Everyone working at his family’s grand Victorian manor strives to maintain the illusion, keeping the modern world safely outside their doors. Dre is expected to follow along and not ask questions.\n\nAt first, Dre works hard to embody her role as ‘Miss Archer’, with comportment lessons and corsets. But somewhere along the way, the performance begins to feel real―as does her bond with this singular boy. Slowly she is overwhelmed by questions: Why the weird adherence to the 19th century, when it’s the dawn of the 22nd? Why has she never met Albie’s elusive parents? Who are her shadowy employers? And what is her job, really?\n\nIn her mounting determination to unlock these mysteries, Dre finds herself flouting the draconian rules of the house. As a series of Russian doll-like revelations brings her closer to the truth, Dre must go to dangerous lengths to protect her young charge, who she has, without quite meaning to, come to love as her own.\n\nMiss Archer is an audaciously original and propulsive debut that deftly explores our yearning for the analogue world as we tumble into the future, and asks what it truly means to be human.",
+        "release_date": "2027-01-05",
+        "release_year": 2027,
+        "pages": 272,
+        "rating": 3.75,
+        "ratings_count": 2,
+        "users_count": 21,
+        "compilation": false,
+        "cached_contributors": [
+          {
+            "author": {
+              "id": 968975,
+              "slug": "jordan-harrison",
+              "name": "Jordan Harrison",
+              "image": {}
+            },
+            "contribution": "Author",
+            "contributor_role_id": 1,
+            "contributor_specialization_id": null,
+            "contributor_role_name": "Author",
+            "contributor_specialization_name": null,
+            "contributor_role_blurb": "The author of a written work.",
+            "contributor_specialization_blurb": null,
+            "primary": true
+          }
+        ],
+        "cached_image": {
+          "id": 7876595,
+          "url": "https://assets.hardcover.app/external_data/4202427/caf7785607653ab7a9b1b99c8ab29119627c40ff.jpeg",
+          "color": "#2e373a",
+          "width": 1862,
+          "height": 2840,
+          "color_name": "Purple",
+          "frame_count": 1
+        },
+        "cached_tags": {
+          "Tag": [],
+          "Mood": [],
+          "Genre": [],
+          "Group": [],
+          "Content Warning": []
+        },
+        "editions": [
+          {
+            "id": 33236271,
+            "title": "Miss Archer",
+            "isbn_10": "006346862X",
+            "isbn_13": "9780063468627",
+            "pages": 272,
+            "release_date": "2027-01-05",
+            "edition_format": "Hardcover",
+            "reading_format_id": 1,
+            "users_count": 12,
+            "language": {
+              "language": "English"
+            },
+            "publisher": {
+              "name": "William Morrow"
+            }
+          }
+        ]
+      },
+      {
+        "id": 1254252,
+        "canonical_id": null,
+        "title": "Our Lady of Blades",
+        "subtitle": null,
+        "slug": "our-lady-of-blades",
+        "description": "Blood Week may have been banned in Rijou, but the streets still run red - and now murder is being sanctioned by the courts. Only a reckless fool would believe they can beat the system. But then, the Greatcoats have always been more than a little reckless . . . Rijou's notorious Court of Blades is as corrupt as it is cutthroat, destroying lives with impunity. Now the city's all-powerful Ascendant Houses have started buying and selling verdicts to enslave and even execute those who oppose them. Into this depraved world of licensed death comes a mysterious duellist who dares to foil the intrigues of the city's elite. They call her Lady Consequence, but years ago she had a different name, until her family was slaughtered and she was consigned to the hellish prison known as the House of Tears. Lady Consequence means to rescue her idealistic younger brother, restore their House and wreak vengeance upon those who betrayed them. But a far more dangerous game is unfolding in the shadows, one which threatens the freedom of the entire nation.",
+        "release_date": "2026-12-05",
+        "release_year": 2026,
+        "pages": 566,
+        "rating": 4.2,
+        "ratings_count": 5,
+        "users_count": 34,
+        "compilation": false,
+        "cached_contributors": [
+          {
+            "author": {
+              "id": 241065,
+              "slug": "sebastien-de-castell-ee54a08c-def0-4769-8150-420e41de955e",
+              "name": "Sebastien de Castell",
+              "image": {}
+            },
+            "contribution": "Author",
+            "contributor_role_id": 1,
+            "contributor_specialization_id": null,
+            "contributor_role_name": "Author",
+            "contributor_specialization_name": null,
+            "contributor_role_blurb": "The author of a written work.",
+            "contributor_specialization_blurb": null,
+            "primary": true
+          }
+        ],
+        "cached_image": {
+          "id": 7088975,
+          "url": "https://assets.hardcover.app/edition/31279313/3ae9b099-c829-452e-aa22-98f4e71a5a3e.jpg",
+          "color": "#402d1c",
+          "width": 360,
+          "height": 570,
+          "color_name": "Black"
+        },
+        "cached_tags": {
+          "Tag": [],
+          "Mood": [],
+          "Genre": [
+            {
+              "tag": "Fantasy",
+              "count": 1,
+              "tagSlug": "fantasy",
+              "category": "Genre",
+              "categorySlug": "genre",
+              "spoilerRatio": 0.0
+            },
+            {
+              "tag": "Fiction",
+              "count": 1,
+              "tagSlug": "fiction",
+              "category": "Genre",
+              "categorySlug": "genre",
+              "spoilerRatio": 0.0
+            },
+            {
+              "tag": "Adventure",
+              "count": 1,
+              "tagSlug": "adventure",
+              "category": "Genre",
+              "categorySlug": "genre",
+              "spoilerRatio": 0.0
+            }
+          ],
+          "Content Warning": []
+        },
+        "editions": [
+          {
+            "id": 31279313,
+            "title": "Our Lady of Blades",
+            "isbn_10": "1787471489",
+            "isbn_13": "9781787471481",
+            "pages": 566,
+            "release_date": "2026-12-05",
+            "edition_format": "Kindle",
+            "reading_format_id": 4,
+            "users_count": 4,
+            "language": {
+              "language": "English"
+            },
+            "publisher": {
+              "name": "Arcadia"
+            }
+          }
+        ]
+      },
+      {
+        "id": 584775,
+        "canonical_id": null,
+        "title": "The Midnight Merchant",
+        "subtitle": null,
+        "slug": "the-midnight-merchant-2027",
+        "description": "Neither here nor there, but long ago…\n\nLegendary merchant Loulie al-Nazari has rescued the jinn realm from collapse beneath the Sandsea, but there is no peace between humans and jinn. When the sultan unveils a twisted magic capable of devastating the balance forever, Loulie must gather her own magics and bargain a deadly alliance to thwart his plans. If she fails, she risks losing her family.\n\nMeanwhile, exiled prince Mazen bin Malik has heard the rumors of unrest in the human cities. Faced with the destiny he has been fleeing his whole life, he must decide: Will he turn away from his brother’s lies to free himself, or will he rewrite his story to claim his inheritance? \n\nFormer thief Aisha bint Louas is also out for vengeance. But, haunted by jinn and memories from a past that is not her own, she struggles to remember herself. To obtain revenge against the sultan that betrayed her, Aisha will have to master not just her death magic, but herself, before she is lost forever.",
+        "release_date": "2027-01-01",
+        "release_year": 2027,
+        "pages": null,
+        "rating": null,
+        "ratings_count": 0,
+        "users_count": 14,
+        "compilation": false,
+        "cached_contributors": [
+          {
+            "author": {
+              "id": 261307,
+              "slug": "chelsea-abdullah",
+              "name": "Chelsea Abdullah",
+              "image": {
+                "id": 7172143,
+                "url": "https://assets.hardcover.app/author/261307/3d645a39-3747-4e15-a873-2b8acb703c65.jpg",
+                "color": "#b4b1ad",
+                "width": 1320,
+                "height": 1772,
+                "color_name": "Silver"
+              }
+            },
+            "contribution": "Author",
+            "contributor_role_id": 1,
+            "contributor_specialization_id": null,
+            "contributor_role_name": "Author",
+            "contributor_specialization_name": null,
+            "contributor_role_blurb": "The author of a written work.",
+            "contributor_specialization_blurb": null,
+            "primary": true
+          }
+        ],
+        "cached_image": {
+          "id": 7172121,
+          "url": "https://assets.hardcover.app/edition/33003252/266702d857382608d3f6beefdd6f36f336cec08f.jpeg",
+          "color": "#907d95",
+          "width": 324,
+          "height": 500,
+          "color_name": "Purple"
+        },
+        "cached_tags": {
+          "Tag": [],
+          "Mood": [],
+          "Genre": [
+            {
+              "tag": "Fantasy",
+              "count": 1,
+              "tagSlug": "fantasy",
+              "category": "Genre",
+              "categorySlug": "genre",
+              "spoilerRatio": 0.0
+            }
+          ],
+          "Content Warning": []
+        },
+        "editions": [
+          {
+            "id": 33003252,
+            "title": "Untitled",
+            "isbn_10": null,
+            "isbn_13": null,
+            "pages": null,
+            "release_date": "2027-04-27",
+            "edition_format": "Hardcover",
+            "reading_format_id": 1,
+            "users_count": 0,
+            "language": null,
+            "publisher": null
+          },
+          {
+            "id": 30550463,
+            "title": "Untitled",
+            "isbn_10": null,
+            "isbn_13": null,
+            "pages": null,
+            "release_date": "2027-01-01",
+            "edition_format": "Hardcover",
+            "reading_format_id": 1,
+            "users_count": 10,
+            "language": null,
+            "publisher": null
+          }
+        ]
+      },
+      {
+        "id": 689565,
+        "canonical_id": null,
+        "title": "Arkana",
+        "subtitle": null,
+        "slug": "arkana",
+        "description": "A woman in hiding, Lenore Emmeranne finds herself at Verenmore after a series of unfortunate events, hoping it would be a clean slate for her. Keeping her head down and blending into the shadows, she simply wants to rest her feet before taking off again.\n\nA man in power, Draven Constantine knows every crack and crevice of the castle. So when he finds her, it breaks his ennui and piques his interest, and their descent into doom begins.\nSet in 1872 at the University of Verenmore, death, deceit, and darkness invade the mountain. Something beyond the understanding is at play, slithering down the spine as Lenore and Draven weave through lies, sink into lust and hold onto life.\n\nFrom the bestselling author of Gothikana, comes a gripping tale of the gloomy, the grotesque, the gothic, and the gravest flavor of love in the unlikeliest of places.",
+        "release_date": "2027-01-05",
+        "release_year": 2027,
+        "pages": 448,
+        "rating": null,
+        "ratings_count": 0,
+        "users_count": 43,
+        "compilation": false,
+        "cached_contributors": [
+          {
+            "author": {
+              "id": 251466,
+              "slug": "runyx",
+              "name": "RuNyx",
+              "image": {
+                "id": 5023450,
+                "url": "https://assets.hardcover.app/author/251466/4db8f8d5-4675-4934-b4cc-5fb70e8a6ed0.jpg",
+                "color": "#dfd2ba",
+                "width": 200,
+                "height": 200,
+                "color_name": "Beige"
+              }
+            },
+            "contribution": "Author",
+            "contributor_role_id": 1,
+            "contributor_specialization_id": null,
+            "contributor_role_name": "Author",
+            "contributor_specialization_name": null,
+            "contributor_role_blurb": "The author of a written work.",
+            "contributor_specialization_blurb": null,
+            "primary": true
+          }
+        ],
+        "cached_image": {
+          "id": 3386972,
+          "url": "https://assets.hardcover.app/editions/30676848/8142084986432956.jpg",
+          "color": "#6b5447",
+          "width": 1080,
+          "height": 1617,
+          "color_name": "Gray",
+          "frame_count": 1
+        },
+        "cached_tags": {
+          "Tag": [],
+          "Mood": [],
+          "Genre": [
+            {
+              "tag": "Fantasy",
+              "count": 1,
+              "tagSlug": "fantasy",
+              "category": "Genre",
+              "categorySlug": "genre",
+              "spoilerRatio": 0.0
+            },
+            {
+              "tag": "Romantic Suspense",
+              "count": 1,
+              "tagSlug": "romantic-suspense",
+              "category": "Genre",
+              "categorySlug": "genre",
+              "spoilerRatio": 0.0
+            },
+            {
+              "tag": "Gothic",
+              "count": 1,
+              "tagSlug": "gothic",
+              "category": "Genre",
+              "categorySlug": "genre",
+              "spoilerRatio": 0.0
+            }
+          ],
+          "Group": [],
+          "Content Warning": []
+        },
+        "editions": [
+          {
+            "id": 33534485,
+            "title": "Arkana",
+            "isbn_10": "1250472164",
+            "isbn_13": "9781250472168",
+            "pages": null,
+            "release_date": "2027-01-05",
+            "edition_format": "Audible",
+            "reading_format_id": 2,
+            "users_count": 1,
+            "language": {
+              "language": "English"
+            },
+            "publisher": {
+              "name": "Macmillan Audio"
+            }
+          },
+          {
+            "id": 30676848,
+            "title": "Arkana",
+            "isbn_10": null,
+            "isbn_13": null,
+            "pages": null,
+            "release_date": "2025-01-01",
+            "edition_format": "Kindle",
+            "reading_format_id": 4,
+            "users_count": 35,
+            "language": {
+              "language": "English"
+            },
+            "publisher": null
+          },
+          {
+            "id": 33557037,
+            "title": "Arkana",
+            "isbn_10": "125045834X",
+            "isbn_13": "9781250458346",
+            "pages": 448,
+            "release_date": "2027-01-05",
+            "edition_format": "Hardcover",
+            "reading_format_id": 1,
+            "users_count": 0,
+            "language": {
+              "language": "English"
+            },
+            "publisher": {
+              "name": "Bramble"
+            }
+          },
+          {
+            "id": 33628916,
+            "title": "Arkana",
+            "isbn_10": "1250458358",
+            "isbn_13": "9781250458353",
+            "pages": 448,
+            "release_date": "2027-01-05",
+            "edition_format": null,
+            "reading_format_id": 4,
+            "users_count": 0,
+            "language": {
+              "language": "English"
+            },
+            "publisher": {
+              "name": "Bramble"
+            }
+          }
+        ]
+      },
+      {
+        "id": 2172780,
+        "canonical_id": 2039314,
+        "title": "Evermore #2",
+        "subtitle": null,
+        "slug": "evermore-2",
+        "description": "Preorder the much anticipated follow-up to New York Times bestselling author Julie Soto's dark and lush romantasy Rose in Chains! Briony and Toven's story continues in the spellbinding second book in the Evermore trilogy.",
+        "release_date": "2026-12-01",
+        "release_year": 2026,
+        "pages": null,
+        "rating": null,
+        "ratings_count": 0,
+        "users_count": 4,
+        "compilation": false,
+        "cached_contributors": [
+          {
+            "author": {
+              "id": 346826,
+              "slug": "julie-soto",
+              "name": "Julie Soto",
+              "image": {
+                "id": 5193543,
+                "url": "https://assets.hardcover.app/author/346826/37b01565-6a54-48e7-a8e5-3809bd856b0a.jpg",
+                "color": "#c1b7a5",
+                "width": 700,
+                "height": 891,
+                "color_name": "Silver"
+              }
+            },
+            "contribution": "Author",
+            "contributor_role_id": 1,
+            "contributor_specialization_id": null,
+            "contributor_role_name": "Author",
+            "contributor_specialization_name": null,
+            "contributor_role_blurb": "The author of a written work.",
+            "contributor_specialization_blurb": null,
+            "primary": true
+          }
+        ],
+        "cached_image": {
+          "id": 6049735,
+          "url": "https://assets.hardcover.app/edition/32387421/8608fd2e9d28b7699aa3b02c8d946a436dcb0b29.jpeg",
+          "color": "#3b320f",
+          "width": 328,
+          "height": 500,
+          "color_name": "Brown"
+        },
+        "cached_tags": {
+          "Tag": [],
+          "Mood": [],
+          "Genre": [],
+          "Group": [],
+          "Content Warning": []
+        },
+        "editions": []
+      }
+    ]
+  }
+}
