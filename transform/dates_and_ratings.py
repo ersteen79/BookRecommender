@@ -16,7 +16,7 @@ DAYS_AHEAD = 30
 def parse_date(text):
     """Return a real date and how exact it is: day, month, year or unknown."""
     match = re.fullmatch(r"(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?", str(text))
-    if not match or match.group(1) == "0001":  # year 1 stands for "no date"
+    if not match or int(match.group(1)) < 100:  # years like 1 or 6 are mistakes
         return None, "unknown"
     year, month, day = match.groups()
     try:

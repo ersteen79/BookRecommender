@@ -3,10 +3,12 @@ import logging
 import re
 from collections import Counter, defaultdict
 from pathlib import Path
+from statistics import median_high
 
 import pandas as pd
 
 RAW_FOLDER = Path(__file__).resolve().parent.parent / "data" / "raw"
+SHORT_BOOK = 50  # a page count under this gets checked against the editions
 AUDIOBOOK = 2  # Hardcover's reading_format_id: 1 print, 2 audiobook, 4 ebook
 FORMAT_ORDER = {1: 0, 4: 1}  # prefer print, then ebook, then anything else
 
@@ -101,6 +103,16 @@ def edition_order(edition):
     return FORMAT_ORDER.get(edition["reading_format_id"], 2), -edition["users_count"]
 
 
+def choose_pages(book_pages, edition_pages):
+    """Use the book's page count, unless it's tiny and its editions say otherwise."""
+    if not edition_pages:
+        return book_pages
+    typical = median_high(edition_pages)
+    if not book_pages or (book_pages < SHORT_BOOK and typical > book_pages):
+        return typical
+    return book_pages
+
+
 def make_row(book):
     """Build one row from a book and its editions, or None if it isn't usable."""
     english = [e for e in book["editions"] if get_language(e) == "English"]
@@ -121,7 +133,7 @@ def make_row(book):
         "description": book["description"],
         "release_date": book["release_date"],
         "release_year": book["release_year"],
-        "pages": book["pages"] or (pages[0] if pages else None),
+        "pages": choose_pages(book["pages"], pages),
         "cover_url": (book["cached_image"] or {}).get("url"),
         "rating": book["rating"],
         "ratings_count": book["ratings_count"],
