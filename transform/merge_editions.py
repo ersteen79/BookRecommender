@@ -3,6 +3,7 @@ import logging
 import re
 from collections import Counter, defaultdict
 from pathlib import Path
+from statistics import median_high
 
 import pandas as pd
 
@@ -99,6 +100,17 @@ def edition_order(edition):
     """Sort print before ebook, then by number of readers."""
     return FORMAT_ORDER.get(edition["reading_format_id"], 2), -edition["users_count"]
 
+def choose_pages(book_pages, edition_pages):
+    """Choose the number of pages for a book, using median high of editions if pages are not available or look too low."""
+    if not edition_pages:
+        return book_pages
+    typical = median_high(edition_pages)
+    if not book_pages:
+        return typical 
+    if book_pages < 50 and typical > book_pages:
+        return typical
+    return book_pages
+
 
 def make_row(book):
     """Build one row from a book and its editions, or None if it isn't usable."""
@@ -120,7 +132,7 @@ def make_row(book):
         "description": book["description"],
         "release_date": book["release_date"],
         "release_year": book["release_year"],
-        "pages": book["pages"] or (pages[0] if pages else None),
+        "pages": choose_pages(book["pages"], pages),
         "cover_url": (book["cached_image"] or {}).get("url"),
         "rating": book["rating"],
         "ratings_count": book["ratings_count"],
