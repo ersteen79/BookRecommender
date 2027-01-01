@@ -1,8 +1,6 @@
 import json
 from pathlib import Path
 
-from pandas.plotting import table
-
 from merge_editions import merge_editions
 
 SAMPLES = Path(__file__).parent / "samples"
